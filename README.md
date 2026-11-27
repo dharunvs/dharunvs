@@ -17,10 +17,12 @@ I build software that connects systems, automates workflows and turns complex re
 ## Selected work
 
 - **[Server Monitor](https://github.com/dharunvs/server-monitor)** — Go-based infrastructure monitoring with TCP checks, service health, PostgreSQL persistence and Telegram notifications.
-- **API ecosystem intelligence** — Exploring API contracts, integration workflows and automated verification.
-- **AI developer tools** — Exploring structured context and engineering decision capture for coding agents.
+- **[Noxyn — engineering case study](case-studies/noxyn.md)** — API ecosystem intelligence, durable workflows and evidence-backed verification.
+- **[Journey — engineering case study](case-studies/journey.md)** — Structured engineering context and decision capture for AI coding agents.
 
 Some product and client work is maintained in private repositories. I'm happy to discuss relevant architecture, technical trade-offs and non-confidential demonstrations.
+
+[Evaluation methodology](case-studies/evaluation.md) · [Demo walkthroughs](case-studies/demo-walkthroughs.md)
 
 ## What I care about
 
