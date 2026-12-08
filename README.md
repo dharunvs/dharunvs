@@ -1,8 +1,8 @@
 # Dharun Sivakumar
 
-**Software Engineer — Backend Systems, Applied AI & Developer Tools**
+**AI Engineer — RAG, LLM Agents & Developer Tools**
 
-I build software that connects systems, automates workflows and turns complex requirements into maintainable products. My experience spans SaaS development, API integrations, infrastructure and AI-assisted engineering.
+I build retrieval systems, LLM agents and developer tooling that hold up in production. Previously founding engineer at hiringbae, where I led the build of OZ, a version-aware context platform for coding agents (124 developer sign-ups in 2 hours at early access). Today I work on platform and full-stack engineering for a B2B invoicing SaaS.
 
 ## Engineering focus
 
@@ -16,6 +16,7 @@ I build software that connects systems, automates workflows and turns complex re
 
 ## Selected work
 
+- **[tryoz.dev](https://tryoz.dev)** — Version-aware documentation retrieval for coding agents: hybrid search (pgvector + PostgreSQL full-text, reciprocal-rank fusion), pinned-version ingestion and a recall@5 eval gate. MCP server in progress.
 - **[Server Monitor](https://github.com/dharunvs/server-monitor)** — Go-based infrastructure monitoring with TCP checks, service health, PostgreSQL persistence and Telegram notifications.
 - **[Noxyn — engineering case study](case-studies/noxyn.md)** — API ecosystem intelligence, durable workflows and evidence-backed verification.
 - **[Journey — engineering case study](case-studies/journey.md)** — Structured engineering context and decision capture for AI coding agents.
