@@ -17,7 +17,7 @@ I build retrieval systems, LLM agents and developer tooling that hold up in prod
 
 ## Selected work
 
-- **[tryoz.dev](https://tryoz.dev)** — Version-aware documentation retrieval for coding agents: hybrid search (pgvector + PostgreSQL full-text, reciprocal-rank fusion), pinned-version ingestion and cross-encoder reranking. 92% recall@5 on a labelled eval set, with a recall@5 quality gate; wrong-version results cut from 64% to 0%. Live MCP server serving search to Claude Code and Cursor.
+- **[tryoz.dev](https://tryoz.dev)** — Version-aware documentation retrieval for coding agents: hybrid search (pgvector + PostgreSQL full-text, reciprocal-rank fusion), pinned-version ingestion and cross-encoder reranking. 93% recall@5 on a labelled eval set, with a recall@5 quality gate; wrong-version results cut from 64% to 0%. Live MCP server serving search to Claude Code and Cursor.
 - **[Server Monitor](https://github.com/dharunvs/server-monitor)** — Go-based infrastructure monitoring with TCP checks, service health, PostgreSQL persistence and Telegram notifications.
 - **[Noxyn — engineering case study](case-studies/noxyn.md)** — API ecosystem intelligence, durable workflows and evidence-backed verification.
 - **[Journey — engineering case study](case-studies/journey.md)** — Structured engineering context and decision capture for AI coding agents.
