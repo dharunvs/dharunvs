@@ -1,6 +1,6 @@
 # Dharun Sivakumar
 
-**AI Engineer — RAG, LLM Agents & Developer Tools**
+**AI Engineer - RAG, LLM Agents & Developer Tools**
 
 I build retrieval systems, LLM agents and developer tooling that hold up in production. Previously founding engineer at hiringbae, where I led the build of OZ, a version-aware context platform for coding agents (124 developer sign-ups in 2 hours at early access). Today I work on platform and full-stack engineering for a B2B invoicing SaaS.
 
