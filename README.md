@@ -2,7 +2,7 @@
 
 **AI Engineer - RAG, LLM Agents & Developer Tools**
 
-I build retrieval systems, LLM agents and developer tooling that hold up in production. Previously founding engineer at hiringbae, where I led the build of OZ, a version-aware context platform for coding agents (124 developer sign-ups in 2 hours at early access). Most recently I worked on platform and full-stack engineering for a B2B invoicing SaaS.
+I build retrieval systems, LLM agents and developer tooling that hold up in production. Previously co-founder and founding engineer at hiringbae, where I led the build of OZ, a version-aware context platform for coding agents (124 developer sign-ups in 2 hours at early access). Most recently I worked on platform and full-stack engineering for a B2B invoicing SaaS.
 
 ## Engineering focus
 
